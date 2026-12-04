@@ -9,7 +9,7 @@
   "posted": "2026-12-01",
   "deadline": "",
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-04"
  },
  {
   "company": "Who Gives A Crap",
@@ -21,7 +21,7 @@
   "posted": "2026-11-26",
   "deadline": "",
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-04"
  },
  {
   "company": "HelloFresh",
@@ -33,7 +33,7 @@
   "posted": "2026-11-20",
   "deadline": "",
   "first_seen": "2026-11-20",
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-04"
  },
  {
   "company": "GoFundMe",
@@ -45,7 +45,7 @@
   "posted": "2026-11-18",
   "deadline": "",
   "first_seen": "2026-11-18",
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-04"
  },
  {
   "company": "Airbnb",
@@ -57,7 +57,7 @@
   "posted": "2026-11-17",
   "deadline": "",
   "first_seen": "2026-11-18",
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-04"
  },
  {
   "company": "Mozilla",
@@ -69,7 +69,7 @@
   "posted": "2026-11-16",
   "deadline": "",
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-04"
  },
  {
   "company": "HelloFresh",
@@ -81,7 +81,7 @@
   "posted": "2026-11-12",
   "deadline": "",
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-04"
  },
  {
   "company": "Fastned",
@@ -93,7 +93,7 @@
   "posted": "2026-11-11",
   "deadline": "",
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-04"
  },
  {
   "company": "Airbnb",
@@ -105,7 +105,19 @@
   "posted": "2026-11-06",
   "deadline": "",
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-04"
+ },
+ {
+  "company": "HelloFresh",
+  "lane": "NL / EU sponsor",
+  "love": false,
+  "title": "Director Performance Marketing",
+  "location": "New York, NY, United States",
+  "url": "https://careers.hellofresh.com/global/en/job/8328011?gh_jid=8328011",
+  "posted": "2026-11-05",
+  "deadline": "",
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04"
  },
  {
   "company": "HelloFresh",
@@ -117,7 +129,7 @@
   "posted": "2026-11-04",
   "deadline": "",
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-04"
  },
  {
   "company": "HelloFresh",
@@ -129,7 +141,7 @@
   "posted": "2026-11-03",
   "deadline": "",
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-04"
  },
  {
   "company": "HelloFresh",
@@ -141,19 +153,19 @@
   "posted": "2026-10-30",
   "deadline": "",
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-04"
  },
  {
-  "company": "Oura",
-  "lane": "Remote impact",
+  "company": "HelloFresh",
+  "lane": "NL / EU sponsor",
   "love": false,
-  "title": "Lead Counsel, Commercial and Marketing, EMEA",
-  "location": "Hybrid - London, England",
-  "url": "https://job-boards.greenhouse.io/oura/jobs/4449640009",
-  "posted": "2026-10-20",
+  "title": "Director Performance Marketing ( all genders)",
+  "location": "Berlin, Berlin, Germany",
+  "url": "https://careers.hellofresh.com/global/en/job/8324281?gh_jid=8324281",
+  "posted": "2026-10-27",
   "deadline": "",
-  "first_seen": "2026-11-17",
-  "last_seen": "2026-12-03"
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04"
  },
  {
   "company": "HelloFresh",
@@ -165,7 +177,7 @@
   "posted": "2026-10-13",
   "deadline": "",
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-04"
  },
  {
   "company": "Vinted",
@@ -177,7 +189,7 @@
   "posted": "2026-10-12",
   "deadline": "",
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-04"
  },
  {
   "company": "Airbnb",
@@ -189,7 +201,7 @@
   "posted": "2026-10-08",
   "deadline": "",
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-04"
  },
  {
   "company": "HelloFresh",
@@ -201,18 +213,6 @@
   "posted": "2026-09-24",
   "deadline": "",
   "first_seen": "2026-11-17",
-  "last_seen": "2026-12-03"
- },
- {
-  "company": "Wikimedia Foundation",
-  "lane": "Remote impact",
-  "love": false,
-  "title": "Head of Marketing",
-  "location": "Remote",
-  "url": "https://job-boards.greenhouse.io/wikimedia/jobs/8127761",
-  "posted": "2026-08-18",
-  "deadline": "",
-  "first_seen": "2026-11-17",
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-04"
  }
 ]
