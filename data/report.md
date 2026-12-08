@@ -1,17 +1,21 @@
 # Role Radar feed — 2026-12-08
 
-Checked 35 of 41 company job boards. 18 matching roles open. 0 new and fresh, 0 closed since last run.
+Checked 35 of 41 company job boards. 18 matching roles open. 2 new and fresh, 2 closed since last run.
 
 ## New since last run (posted ≤60 days, or a loved brand)
 
-- none
+- **Who Gives A Crap** — Director of Lifecycle Marketing (Fixed Term Contract) · Melbourne, VIC Australia (Remote) · posted 2026-12-08 (today) · https://job-boards.greenhouse.io/whogivesacrap/jobs/8975319002
+- **HelloFresh** — Team Lead, Display and Video Marketing · New York, NY, United States · posted 2026-12-08 (today) · https://careers.hellofresh.com/global/en/job/8213591?gh_jid=8213591
 
 ## Closed since last run (gone from the company's own board)
 
-- none
+- Airbnb — Business Operations and Growth Lead, Asia · https://careers.airbnb.com/positions/8242459?gh_jid=8242459
+- HelloFresh — Team Lead, Display and Video Marketing · https://careers.hellofresh.com/global/en/job/8213589?gh_jid=8213589
 
 ## All matching open roles
 
+- **Who Gives A Crap** — Director of Lifecycle Marketing (Fixed Term Contract) · Melbourne, VIC Australia (Remote) · posted 2026-12-08 (today) · https://job-boards.greenhouse.io/whogivesacrap/jobs/8975319002
+- **HelloFresh** — Team Lead, Display and Video Marketing · New York, NY, United States · posted 2026-12-08 (today) · https://careers.hellofresh.com/global/en/job/8213591?gh_jid=8213591
 - **HelloFresh** — Online Growth Marketing Lead (all genders) · København, Capital RegionDenmark, Denmark · posted 2026-12-01 (7d ago) · https://careers.hellofresh.com/global/en/job/8430957?gh_jid=8430957
 - **Who Gives A Crap** — Director of Brand Strategy · Australia (Remote) · posted 2026-11-26 (12d ago) · https://job-boards.greenhouse.io/whogivesacrap/jobs/8951028002
 - **HelloFresh** — Associate Director, Global Partnerships (all genders) · Berlin, Berlin, Germany · posted 2026-11-20 (18d ago) · https://careers.hellofresh.com/global/en/job/8402837?gh_jid=8402837
@@ -28,8 +32,6 @@ Checked 35 of 41 company job boards. 18 matching roles open. 0 new and fresh, 0 
 - **HelloFresh** — Director Performance Marketing ( all genders) · Berlin, Berlin, Germany · posted 2026-10-27 (42d ago) · https://careers.hellofresh.com/global/en/job/8324281?gh_jid=8324281
 - **HelloFresh** — Team Lead Growth Optimisation (all genders)  · Berlin, Berlin, Germany · posted 2026-10-13 (56d ago) · https://careers.hellofresh.com/global/en/job/8256072?gh_jid=8256072
 - **Vinted** — Digital Marketing Operations Lead, Digital Marketing · Vilnius, Lithuania · posted 2026-10-12 (57d ago) · https://careers.vinted.com/jobs/5000882101?gh_jid=5000882101
-- **Airbnb** — Business Operations and Growth Lead, Asia · Singapore · posted 2026-10-08 (61d ago) · https://careers.airbnb.com/positions/8242459?gh_jid=8242459
-- **HelloFresh** — Team Lead, Display and Video Marketing · New York, NY, United States · posted 2026-09-24 (75d ago) · https://careers.hellofresh.com/global/en/job/8213589?gh_jid=8213589
 
 ## Boards that could not be read (fix the slug in companies.json)
 

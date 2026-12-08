@@ -39,7 +39,7 @@
   "url": "https://careers.airbnb.com/positions/8207342?gh_jid=8207342"
  },
  "greenhouse:airbnb:8242459": {
-  "closed": "",
+  "closed": "2026-12-08",
   "company": "Airbnb",
   "deadline": "",
   "first_seen": "2026-11-17",
@@ -156,7 +156,7 @@
   "url": "https://careers.hellofresh.com/global/en/job/8140038?gh_jid=8140038"
  },
  "greenhouse:hellofresh:8213589": {
-  "closed": "",
+  "closed": "2026-12-08",
   "company": "HelloFresh",
   "deadline": "",
   "first_seen": "2026-11-17",
@@ -167,6 +167,19 @@
   "posted": "2026-09-24",
   "title": "Team Lead, Display and Video Marketing",
   "url": "https://careers.hellofresh.com/global/en/job/8213589?gh_jid=8213589"
+ },
+ "greenhouse:hellofresh:8213591": {
+  "closed": "",
+  "company": "HelloFresh",
+  "deadline": "",
+  "first_seen": "2026-12-08",
+  "lane": "NL / EU sponsor",
+  "last_seen": "2026-12-08",
+  "location": "New York, NY, United States",
+  "love": false,
+  "posted": "2026-12-08",
+  "title": "Team Lead, Display and Video Marketing",
+  "url": "https://careers.hellofresh.com/global/en/job/8213591?gh_jid=8213591"
  },
  "greenhouse:hellofresh:8256072": {
   "closed": "",
@@ -362,6 +375,19 @@
   "posted": "2026-11-26",
   "title": "Director of Brand Strategy",
   "url": "https://job-boards.greenhouse.io/whogivesacrap/jobs/8951028002"
+ },
+ "greenhouse:whogivesacrap:8975319002": {
+  "closed": "",
+  "company": "Who Gives A Crap",
+  "deadline": "",
+  "first_seen": "2026-12-08",
+  "lane": "Remote impact",
+  "last_seen": "2026-12-08",
+  "location": "Melbourne, VIC Australia (Remote)",
+  "love": false,
+  "posted": "2026-12-08",
+  "title": "Director of Lifecycle Marketing (Fixed Term Contract)",
+  "url": "https://job-boards.greenhouse.io/whogivesacrap/jobs/8975319002"
  },
  "greenhouse:wikimedia:8127761": {
   "closed": "2026-12-04",
