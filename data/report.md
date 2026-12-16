@@ -1,14 +1,14 @@
 # Role Radar feed — 2026-12-16
 
-Checked 34 of 41 company job boards. 25 matching roles open. 1 new and fresh, 1 closed since last run.
+Checked 34 of 41 company job boards. 25 matching roles open. 0 new and fresh, 0 closed since last run.
 
 ## New since last run (posted ≤60 days, or a loved brand)
 
-- **HelloFresh** — Retention and CRM Lead · Sydney, New South Wales, Australia · posted 2026-12-15 (1d ago) · https://careers.hellofresh.com/global/en/job/8435861?gh_jid=8435861
+- none
 
 ## Closed since last run (gone from the company's own board)
 
-- HelloFresh — Chief Marketing Officer, Factor Europe · https://careers.hellofresh.com/global/en/job/8305816?gh_jid=8305816
+- none
 
 ## All matching open roles
 
